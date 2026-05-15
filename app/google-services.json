@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "154576992366",
+    "project_id": "santepriceindex-11066",
+    "storage_bucket": "santepriceindex-11066.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:154576992366:android:d54b0b3008753c1aa98e7f",
+        "android_client_info": {
+          "package_name": "com.example.santepriceindex"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD9lfn8VHoHr50uCP2xVQrrrPKbzEUpKkk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
